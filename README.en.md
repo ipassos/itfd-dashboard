@@ -1,6 +1,6 @@
 # 🌐 Territorial Index of Digital Friction (TIDF) | Dashboard
 
-[![Acess the Dashboard](https://img.shields.io/badge/Acesso_ao_Dashboard-ShinyApps.io-blue?style=for-the-badge)](https://ipassos.shinyapps.io/itfd-dashboard/)
+[![Access the Dashboard](https://img.shields.io/badge/Acesso_ao_Dashboard-ShinyApps.io-blue?style=for-the-badge)](https://ipassos.shinyapps.io/itfd-dashboard/)
 
 [ 🇧🇷 Versão em Português ](README.pt.md)
 
@@ -22,7 +22,7 @@ The dashboard currently provides the cartographic mapping of the foundational va
 
 *Note: the definitive composite indicator is currently undergoing mathematical modeling using Principal Component Analysis (PCA) and will be integrated soon.*
 
-### 🛠️ TechsStack &aArchitecture
+### 🛠️ Techs Stack & Architecture
 
 This dashboard was built entirely with open-source tools:
 
@@ -32,6 +32,7 @@ This dashboard was built entirely with open-source tools:
 * **i18n:** custom dynamic dictionary for real-time PT/EN translation.
 
 **Folder structure:**
+
 The application follows a modular architecture for separation of concerns:
 - `global.R`: loads libraries, spatial datasets (`.rds`), and the translation dictionary.
 - `ui.R`: defines the static HTML skeleton, UI layout, and dark mode toggles.
@@ -48,7 +49,7 @@ This project uses `renv` for dependency management to ensure full reproducibilit
    
 2. Open the project in RStudio (open the `.Rproj` file if available).
 
-3. `renv`should automatically bootstrap itself. If it doesn't, run: 
+3. Install renv if it doesn't bootstrap automatically: 
 
 ```r
 install.packages("renv")
