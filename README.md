@@ -41,7 +41,7 @@ This project uses `renv` for dependency management to ensure full reproducibilit
 
 1. Clone this repository:
    ```bash
-   git clone [https://codeberg.org/ipassos/itfd-dashboard.git](https://codeberg.org/ipassos/itfd-dashboard.git)
+   git clone https://codeberg.org/ipassos/itfd-dashboard.git
    ```
    
 2. Open the project in RStudio (open the `.Rproj` file if available).
