@@ -1,6 +1,6 @@
 # 🌐 Territorial Index of Digital Friction (TIDF) | Dashboard
 
-[ 🇺🇸 English Version ](README.md) | [ 🇧🇷 Versão em Português ](README.pt.md)
+[ 🇧🇷 Versão em Português ](README.pt.md)
 
 ---
 
