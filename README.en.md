@@ -8,7 +8,7 @@
 
 ## 🇺🇸 English version
 
-Status: in progress (Phase 1: EDA)
+🚧 Status: in progress (Phase 1: EDA)
 
 ### About the project
 
