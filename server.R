@@ -74,7 +74,7 @@ function(input, output, session) {
                         h4(t_txt("titulo_codigo", lang)),
                         p(t_txt("texto_codigo", lang)),
                         tags$a(
-                          href = "https://codeberg.org/SEU_USUARIO/SEU_REPO", 
+                          href = "https://codeberg.org/ipassos/itfd-dashboard.git", 
                           target = "_blank", 
                           class = "btn btn-outline-primary", 
                           style = "margin-bottom: 20px;",

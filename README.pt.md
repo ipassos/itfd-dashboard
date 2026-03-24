@@ -1,10 +1,9 @@
 # 🌐  Índice Territorial de Fricção Digital (ITFD) | Dashboard
 
-[ 🇺🇸 English Version ](#english-version) | [ 🇧🇷 Versão em Português ](#versão-em-português)
+[ 🇺🇸 English Version ](README.md) | [ 🇧🇷 Versão em Português ](README.pt.md)
 
 ---
 
-## 🇧🇷 Versão em Português
 
 ### Sobre o projeto
 
@@ -43,7 +42,7 @@ Este projeto utiliza o `renv` para gerenciamento de dependências, garantindo to
 1. Clone este repositório:
 
    ```bash
-   git clone [https://codeberg.org/SEU_USUARIO/SEU_REPO.git](https://codeberg.org/SEU_USUARIO/SEU_REPO.git)
+   git clone [https://codeberg.org/ipassos/itfd-dashboard.git](https://codeberg.org/ipassos/itfd-dashboard.git)
    ```
    
 2. Abra o projeto no RStudio (abrindo o arquivo `.Rproj`, se disponível).
