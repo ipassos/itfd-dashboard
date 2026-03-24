@@ -1,5 +1,7 @@
 # 🌐  Índice Territorial de Fricção Digital (ITFD) | Dashboard
 
+[![Acesso ao Dashboard](https://img.shields.io/badge/Acesso_ao_Dashboard-ShinyApps.io-blue?style=for-the-badge)](https://ipassos.shinyapps.io/itfd-dashboard/)
+
 [ 🇺🇸 English Version ](README.md) 
 
 ---
