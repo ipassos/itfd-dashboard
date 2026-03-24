@@ -1,4 +1,4 @@
-# 🌐  Índice Territorial de Fricção Digital (ITFD) | Dashboard
+# Índice Territorial de Fricção Digital (ITFD) | Dashboard
 
 [![Acesso ao Dashboard](https://img.shields.io/badge/Acesso_ao_Dashboard-ShinyApps.io-blue?style=for-the-badge)](https://ipassos.shinyapps.io/itfd-dashboard/)
 
@@ -22,7 +22,7 @@ Atualmente, o painel disponibiliza o mapeamento cartográfico das variáveis fun
 
 *Nota: o indicador sintético definitivo está atualmente em fase de modelagem matemática utilizando Análise de Componentes Principais (PCA) e será integrado em breve.*
 
-### 🛠️ Tecnologias e Arquitetura
+###  Tecnologias e arquitetura
 
 Este painel foi construído inteiramente com ferramentas de código aberto:
 
@@ -37,7 +37,7 @@ A aplicação segue uma arquitetura modular para separação de responsabilidade
 - `ui.R`: define o esqueleto HTML estático, layout da interface e botões de modo escuro.
 - `server.R`: gerencia a lógica reativa, cruzamentos espaciais e componentes interativos.
 
-### 🚀 Como rodar localmente
+### Como rodar localmente
 
 Este projeto utiliza o `renv` para gerenciamento de dependências, garantindo total reprodutibilidade.
 
@@ -67,7 +67,7 @@ renv::restore()
 shiny::runApp()
 ```
 
-### 💻 Sobre a autora
+### Sobre a autora
 
 Iara Cunha Passos
 

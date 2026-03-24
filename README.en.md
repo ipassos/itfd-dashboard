@@ -1,4 +1,4 @@
-# 🌐 Territorial Index of Digital Friction (TIDF) | Dashboard
+# Territorial Index of Digital Friction (TIDF) | Dashboard
 
 [![Access the Dashboard](https://img.shields.io/badge/Acesso_ao_Dashboard-ShinyApps.io-blue?style=for-the-badge)](https://ipassos.shinyapps.io/itfd-dashboard/)
 
@@ -8,9 +8,10 @@
 
 ## 🇺🇸 English version
 
-🚧 Status: in progress (Phase 1: EDA)
+Status: in progress (Phase 1: EDA)
 
 ### About the project
+
 Welcome to the interactive mapping dashboard of sociotechnical inequalities in Porto Alegre, Brazil. This open-source application is the product of a Bachelor's Thesis in Statistics at the Federal University of Rio Grande do Sul (UFRGS), supervised by Prof. Cristiano Lima Hackmann.
 
 The **Territorial Index of Digital Friction (TIDF)** proposes that digital exclusion is not merely about smartphone ownership, but an accumulation of material and bureaucratic frictions imposed by the territory in platform capitalism. 
@@ -24,7 +25,7 @@ The dashboard currently provides the cartographic mapping of the foundational va
 
 *Note: the definitive composite indicator is currently undergoing mathematical modeling using Principal Component Analysis (PCA) and will be integrated soon.*
 
-### 🛠️ Techs Stack & Architecture
+### Tech stack & architecture
 
 This dashboard was built entirely with open-source tools:
 
@@ -40,7 +41,7 @@ The application follows a modular architecture for separation of concerns:
 - `ui.R`: defines the static HTML skeleton, UI layout, and dark mode toggles.
 - `server.R`: handles reactive logic, spatial joins, and interactive components.
 
-### 🚀 How to run locally
+### How to run locally
 
 This project uses `renv` for dependency management to ensure full reproducibility.
 
@@ -69,7 +70,7 @@ renv::restore()
 shiny::runApp()
 ```
 
-### 💻 About the Author
+### About the Author
 
 *Iara Cunha Passos*
 
