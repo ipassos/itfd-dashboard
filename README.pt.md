@@ -1,6 +1,6 @@
 # 🌐  Índice Territorial de Fricção Digital (ITFD) | Dashboard
 
-[ 🇺🇸 English Version ](README.md) | [ 🇧🇷 Versão em Português ](README.pt.md)
+[ 🇺🇸 English Version ](README.md) 
 
 ---
 
