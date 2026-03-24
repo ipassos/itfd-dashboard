@@ -6,6 +6,7 @@
 
 ---
 
+🚧 Status: em desenvolvimento (Fase 1: EDA)
 
 ### Sobre o projeto
 
