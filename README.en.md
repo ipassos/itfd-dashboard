@@ -8,6 +8,8 @@
 
 ## 🇺🇸 English version
 
+🚧 Status: in progress (Phase 1: EDA)
+
 ### About the project
 Welcome to the interactive mapping dashboard of sociotechnical inequalities in Porto Alegre, Brazil. This open-source application is the product of a Bachelor's Thesis in Statistics at the Federal University of Rio Grande do Sul (UFRGS), supervised by Prof. Cristiano Lima Hackmann.
 
