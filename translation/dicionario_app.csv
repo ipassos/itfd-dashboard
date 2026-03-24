@@ -1,0 +1,68 @@
+tipo;chave;pt;en
+ui;titulo_app;ÍNDICE TERRITORIAL DE FRICÇÃO DIGITAL (ITFD);TERRITORIAL INDEX OF DIGITAL FRICTION (TIDF)
+ui;titulo_controles;CONTROLES DE FRICÇÃO URBANA;URBAN FRICTION CONTROLS
+ui;desc_controles;Selecione a variável de infraestrutura para explorar a distribuição territorial em Porto Alegre:;Select the infrastructure variable to explore the territorial distribution in Porto Alegre:
+ui;label_variavel;Variável Principal:;Main Variable:
+ui;titulo_caixa_exp;O que este mapa mostra?;What does this map show?
+ui;msg_rodape;Explore o mapa interagindo com os setores censitários.;Explore the map by interacting with the census tracts.
+ui;fonte;Fonte: IBGE (2022), DataPOA, CPRM, INEP;Source: IBGE (2022), DataPOA, CPRM, INEP
+ui;aba_mapa;Explorador Espacial;Spatial Explorer
+ui;tiulo_mapa; Mapa de fricção urbana; Urban friction map
+ui;titulo_tabela;Dados detalhados por setor;Detailed data by tract
+ui;aba_sobre;Sobre o projeto;About the project
+ui;titulo_sobre;Infraestrutura e fricção digital em Porto Alegre;Infrastructure and digital friction in Porto Alegre
+ui;texto_sobre_1;Esta aplicação mapeia as desigualdades de infraestrutura e acesso em Porto Alegre, integrando dados demográficos, urbanos e tecnológicos para identificar zonas de exclusão.;This application maps infrastructure and access inequalities in Porto Alegre, integrating demographic, urban, and technological data to identify exclusion zones.
+ui;texto_sobre_2;O Índice Territorial de Fricção Digital (ITFD) propõe que a exclusão digital não é apenas a ausência de um smartphone, mas um acúmulo de fricções espaciais e materiais que impedem a cidadania plena.;The Territorial Index of Digital Friction (TIDF) proposes that digital exclusion is not just the absence of a smartphone, but an accumulation of spatial and material frictions that prevent full citizenship.
+ui;texto_sobre_3;Nesta versão, esse aplicativo disponibiliza o mapeamento cartográfico das variáveis fundamentais que estruturam essa desigualdade, divididas em quatro eixos:;In this version, the application provides the cartographic mapping of the foundational variables that structure this inequality, divided into four pillars:
+ui;texto_sobre_eixo1;Fricção estatal: distância física e saturação burocrática de equipamentos públicos de saúde e assistência social (CRAS, CREAS e UBS).;State Friction: physical distance and bureaucratic saturation of public health and social assistance facilities (CRAS, CREAS, and UBS).
+ui;texto_sobre_eixo2;Fricção tecnológica e ambiental: mapeamento de desertos de conectividade (antenas/ERBs) e sobreposição de áreas de risco climático.;Technological and environmental friction: mapping of connectivity deserts (cell towers/BTS) and overlapping climate risk areas.
+ui;texto_sobre_eixo3;Fricção de mobilidade: acessibilidade ao transporte público, compreendido como o principal meio para a circulação urbana.;Mobility friction: accessibility to public transportation, understood as the main means for urban circulation.
+ui;texto_sobre_eixo4;Fricção educacional e letramento: indicadores de precariedade de infraestrutura digital escolar e taxas de evasão.;Educational friction and literacy: indicators of precarious school digital infrastructure and dropout rates.
+ui;titulo_proximos_passos;Próximos passos;Next steps
+ui;subtítulo_pca;Cálculo do Índice Territorial de Fricção Digital a partir da técnica de PCA;Calculation of the Territorial Index of Digital Friction using PCA technique
+ui;nota_atualizacao_label;Nota de atualização:;Update note:
+ui;texto_pca_detalhe;Os mapas atuais exibem as dimensões brutas georreferenciadas. O indicador definitivo (ITFD) está atualmente em fase de modelagem matemática utilizando Análise de Componentes Principais (PCA) e será integrado a este painel em breve.;The current maps display the raw georeferenced dimensions. The definitive composite index (TIDF) is currently undergoing mathematical modeling using Principal Component Analysis (PCA) and will be integrated into this dashboard soon.
+ui;col_setor;Cód. setor IBGE;IBGE tract code
+ui;col_pop;População total;Total population
+ui;col_regiao_op;Região do orçamento participativo;Participatory budgeting region
+ui;sem_texto;Metodologia em fase de documentação.;Methodology under documentation.
+variavel;habitantes_por_cras;Assistência Básica: saturação (habitantes/CRAS);Basic assistance: saturation (inhabitants/CRAS)
+variavel;distancia_ubs_metros;Saúde: distância até UBS (metros);Health: distance to UBS (meters)
+variavel;distancia_cras_metros;Assistência Básica: distância até CRAS (metros);Basic Assistance: distance to CRAS (meters)
+variavel;distancia_creas_metros;Assistência Especializada: distância até CREAS (metros);Specialized Assistance: distance to CREAS (meters)
+variavel;habitantes_por_creas;Assistência Especializada: saturação (habitantes/CREAS);Specialized Assistance: saturation (inhabitants/CREAS)
+variavel;habitantes_por_ubs;Saúde: saturação (habitantes/UBS);Health: saturation (inhabitants/UBS)
+variavel;populacao_alvo_assistencia;Demografia: população vulnerável (alvo assistência);Demographics: vulnerable population (assistance target)
+variavel;flag_favela;Território: indicador de favela ou comunidade urbana (0 ou 1);Territory: slum or urban community indicator (0 or 1)
+variavel;custo_social_cras;Assistência Básica: custo social da distância ao CRAS;Basic Assistance: social cost of distance to CRAS
+variavel;custo_social_creas;Assistência Especializada: custo social da distância ao CREAS;Specialized Assistance: social cost of distance to CREAS
+variavel;dist_antena_metros;Telecomunicações: distância até antena/ERB (metros);Telecommunications: distance to cell tower (meters)
+variavel;habitantes_por_antena;Telecomunicações: saturação (habitantes/Antena);Telecommunications: saturation (inhabitants/cell tower)
+variavel;log_oferta_onibus;Mobilidade: oferta de transporte público (log);Mobility: public transport supply (log)
+variavel;flag_risco_ambiental;Meio Ambiente: indicador de risco de enchente/geológico (0 ou 1);Environment: flood/geological risk indicator (0 or 1)
+variavel;precariedade_digital_entorno;Educação: precariedade de infraestrutura digital escolar (0 a 3);Education: school digital infrastructure precariousness (0 to 3)
+variavel;tx_letramento_digital_entorno;Educação: taxa de turmas com informática no entorno (%);Education: surrounding classes with computer science rate (%)
+variavel;taxa_abandono_entorno;Educação: taxa média de abandono escolar no entorno (%);Education: surrounding average school dropout rate (%)
+explicacao;habitantes_por_cras;Avalia a saturação burocrática da assistência social. Mostra a proporção do público-alvo disputando atendimento.;Evaluates the bureaucratic saturation of social assistance. Shows the proportion of the target audience competing for care.
+explicacao;distancia_ubs_metros;Mede a distância física euclidiana (em metros) do centro do setor até a UBS mais próxima.;Measures the physical Euclidean distance (in meters) from the tract center to the nearest UBS.
+explicacao;distancia_cras_metros;Mede a distância física euclidiana (em metros) do centro do setor até o CRAS mais próximo.;Measures the physical Euclidean distance (in meters) from the tract center to the nearest CRAS.
+explicacao;distancia_creas_metros;Mede a distância física euclidiana (em metros) do centro do setor até o CREAS mais próximo.;Measures the physical Euclidean distance (in meters) from the tract center to the nearest CREAS.
+explicacao;habitantes_por_creas;Avalia a saturação burocrática da assistência especializada. Mostra a proporção do público-alvo disputando atendimento no CREAS.;Evaluates the bureaucratic saturation of specialized assistance. Shows the proportion of the target audience competing for care at the CREAS.
+explicacao;habitantes_por_ubs;Avalia a saturação do sistema de saúde básica. Mostra a proporção da população total disputando atendimento na UBS da região.;Evaluates the saturation of the basic health system. Shows the proportion of the total population competing for care at the region's UBS.
+explicacao;populacao_alvo_assistencia;Contabiliza a demanda latente por proteção social, focando em grupos demográficos vulneráveis no setor.;Counts the latent demand for social protection, focusing on vulnerable demographic groups in the tract.
+explicacao;flag_favela;Identifica se o setor censitário é classificado oficialmente pelo IBGE como aglomerado subnormal (favela ou comunidade).;Identifies whether the census tract is officially classified by IBGE as a subnormal agglomeration (slum or community).
+explicacao;custo_social_cras;Penaliza o território multiplicando a distância física ao CRAS pelo volume de população vulnerável que precisa se deslocar.;Penalizes the territory by multiplying the physical distance to the CRAS by the volume of the vulnerable population that needs to commute.
+explicacao;custo_social_creas;Penaliza o território multiplicando a distância física ao CREAS pelo volume de população vulnerável que precisa se deslocar.;Penalizes the territory by multiplying the physical distance to the CREAS by the volume of the vulnerable population that needs to commute.
+explicacao;dist_antena_metros;Mede a distância euclidiana até a Estação Rádio Base (ERB) mais próxima, indicando a facilidade de acesso físico ao sinal de telecomunicação.;Measures the Euclidean distance to the nearest Base Transceiver Station (cell tower), indicating the ease of physical access to the telecommunication signal.
+explicacao;habitantes_por_antena;Estima o congestionamento da infraestrutura de telecomunicações, dividindo a população do entorno pelas antenas disponíveis.;Estimates the congestion of telecommunications infrastructure by dividing the surrounding population by available cell towers.
+explicacao;log_oferta_onibus;Quantifica a acessibilidade ao transporte público através do logaritmo da densidade de linhas e viagens disponíveis no entorno.;Quantifies accessibility to public transport through the logarithm of the density of lines and trips available in the surroundings.
+explicacao;flag_risco_ambiental;Sinaliza a sobreposição do setor censitário com áreas suscetíveis a inundações ou deslizamentos, agravando a exclusão sociotécnica.;Signals the overlap of the census tract with areas susceptible to floods or landslides, worsening sociotechnical exclusion.
+explicacao;precariedade_digital_entorno;Soma a ausência de internet, banda larga e laboratórios de informática nas escolas próximas, indicando apagão material educativo.;Sums the absence of internet, broadband, and computer labs in nearby schools, indicating educational material blackout.
+explicacao;tx_letramento_digital_entorno;Calcula a proporção de turmas com disciplinas de informática nas escolas da região, refletindo a formação tecnológica emancipatória.;Calculates the proportion of classes with computer science subjects in the region's schools, reflecting emancipatory technological education.
+explicacao;taxa_abandono_entorno;Representa a média de evasão das escolas locais, servindo como proxy para a falha da rede de proteção e inserção precária no mercado plataformizado.;Represents the average dropout rate of local schools, serving as a proxy for the failure of the protection network and precarious insertion in the platform labor market.
+ui;col_bairro;Bairro;
+ui;titulo_autoria;Autoria e contexto;Authorship and context
+ui;texto_autoria;Este dashboard está sendo desenvolvido por Iara Cunha Passos como parte do Trabalho de Conclusão de Curso (TCC) do bacharelado em Estatística da UFRGS, orientado pelo Prof. Cristiano Lima Hackmann. A ferramenta visa traduzir espacialmente as métricas de fricção digital em Porto Alegre.;This dashboard is being developed by Iara Cunha Passos as part of the Bachelor's Thesis in Statistics at UFRGS, supervised by Prof. Cristiano Lima Hackmann. The tool aims to spatially translate digital friction metrics in Porto Alegre.
+ui;titulo_codigo;Código Aberto;Open Source
+ui;texto_codigo;O código-fonte deste projeto e o pipeline de dados espaciais estão disponíveis publicamente no Codeberg.;The source code for this project and the spatial data pipeline are publicly available on Codeberg.
+ui;botao_codeberg;Acessar Repositório no Codeberg;Access Repository on Codeberg

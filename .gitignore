@@ -1,0 +1,21 @@
+# Histórico e dados temporários do R
+.Rhistory
+.RData
+.Ruserdata
+
+# Configurações locais do seu RStudio
+.Rproj.user/
+
+# Arquivos do renv 
+renv/library/
+renv/local/
+renv/staging/
+renv/python/
+renv/.gitignore
+
+# Configurações de deploy do Shinyapps.io 
+rsconnect/
+
+# Lixo de SO (Mac e Windows)
+.DS_Store
+Thumbs.db
