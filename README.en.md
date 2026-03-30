@@ -8,7 +8,22 @@
 
 ## 🇺🇸 English version
 
-🚧 Status: in progress (Phase 1: EDA)
+🚧 Status: active development (B.S. Thesis)
+
+This repository contains the ongoing research and code for my B.S. Thesis in Statistics at UFRGS: developing a **Territorial Index of Digital Friction (TIDF) in Porto Alegre**. 
+
+The project is under active academic development, but core analytical features and data visualizations are already live.
+
+**✅ Currently Functional**
+
+* **Live interactive dashboard:** an initial version of the spatial analysis dashboard is already deployed and operational. *(You can explore the live app [here](https://ipassos.shinyapps.io/itfd-dashboard/))*
+* **Automated data ingestion:** scripts for cleaning, structuring, and geocoding the raw municipal datasets are fully operational.
+* **Exploratory Data Analysis (EDA):** initial statistical modeling and demographic distributions have been mapped.
+
+**🚧 Next Phase (In Progress):**
+
+* Deepening the Principal Component Analysis (PCA) to finalize the vulnerability index weights.
+* Integrating the final mathematical models directly into the live Shiny dashboard.
 
 ### About the project
 
