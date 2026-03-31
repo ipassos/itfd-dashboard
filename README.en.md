@@ -8,22 +8,14 @@
 
 ## 🇺🇸 English version
 
-🚧 Status: active development (B.S. Thesis)
+This repository contains the research and code for my B.S. Thesis in Statistics at UFRGS: the development of the **Territorial Index of Digital Friction (TIDF) in Porto Alegre**. 
 
-This repository contains the ongoing research and code for my B.S. Thesis in Statistics at UFRGS: developing a **Territorial Index of Digital Friction (TIDF) in Porto Alegre**. 
+**Core deliverables:**
+* **Live interactive dashboard:** a bilingual spatial analysis dashboard is deployed and operational. *(Explore the live app [here](https://ipassos.shinyapps.io/itfd-dashboard/))*
+* **Statistical modeling (PCA):** the mathematical model for the vulnerability index has been fully integrated.
 
-The project is under active academic development, but core analytical features and data visualizations are already live.
-
-**✅ Currently Functional**
-
-* **Live interactive dashboard:** an initial version of the spatial analysis dashboard is already deployed and operational. *(You can explore the live app [here](https://ipassos.shinyapps.io/itfd-dashboard/))*
-* **Automated data ingestion:** scripts for cleaning, structuring, and geocoding the raw municipal datasets are fully operational.
-* **Exploratory Data Analysis (EDA):** initial statistical modeling and demographic distributions have been mapped.
-
-**🚧 Next Phase (In Progress):**
-
-* Deepening the Principal Component Analysis (PCA) to finalize the vulnerability index weights.
-* Integrating the final mathematical models directly into the live Shiny dashboard.
+**Soon:**
+* **Automated data ingestion:** scripts for cleaning, structuring, and geocoding raw municipal datasets.
 
 ### About the project
 
@@ -31,14 +23,19 @@ Welcome to the interactive mapping dashboard of sociotechnical inequalities in P
 
 The **Territorial Index of Digital Friction (TIDF)** proposes that digital exclusion is not merely about smartphone ownership, but an accumulation of material and bureaucratic frictions imposed by the territory in platform capitalism. 
 
-The dashboard currently provides the cartographic mapping of the foundational variables that structure this inequality, divided into four pillars:
+Currently, the dashboard provides the mapping of both raw variables and the definitive composite index, derived from a Principal Component Analysis (PCA) that reduced the territory into four foundational pillars:
 
 * **State friction:** physical distance and bureaucratic saturation of public health and social assistance facilities.
 * **Technological & environmental friction:** mapping of connectivity deserts (cell towers/BTS) and overlapping climate risk areas.
 * **Mobility friction:** accessibility to public transportation, understood as the essential hardware for urban circulation.
 * **Educational friction:** indicators of precarious school digital infrastructure and dropout rates.
 
-*Note: the definitive composite indicator is currently undergoing mathematical modeling using Principal Component Analysis (PCA) and will be integrated soon.*
+* **Dimension 1 (Structural Blackout):** digital friction combined with sanitary precariousness and structural services overcrowding.
+* **Dimension 2 (Health Isolation):** physical barriers and spatial friction for accessing the Primary Healthcare network (UBS).
+* **Dimension 3 (Social Assistance Cost):** latent demand penalized by the distance and social cost of the social assistance network.
+* **Dimension 4 (Educational Blackout):** digital literacy deserts and the impact of precarious infrastructure on school dropout rates.
+
+*Note: The _General TIDF (Score 0-100)_ is the weighted sum of these components, synthesizing the spatial exclusion of Porto Alegre's platform capitalism.*
 
 ### Tech stack & architecture
 

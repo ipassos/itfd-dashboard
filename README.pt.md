@@ -6,20 +6,23 @@
 
 ---
 
-🚧 Status: em desenvolvimento (Fase 1: EDA)
-
 ### Sobre o projeto
 
 Bem-vindo(a) ao painel interativo de mapeamento das desigualdades sociotécnicas de Porto Alegre, Brasil. Esta aplicação de código aberto é o produto de um Trabalho de Conclusão de Curso (TCC) em Estatística na Universidade Federal do Rio Grande do Sul (UFRGS), sob orientação do Prof. Cristiano Lima Hackmann.
 
 O **Índice Territorial de Fricção Digital (ITFD)** propõe que a exclusão digital não se resume à posse de um smartphone, mas a um acúmulo de fricções materiais e burocráticas impostas pelo território no capitalismo de plataforma. 
 
-Atualmente, o painel disponibiliza o mapeamento cartográfico das variáveis fundamentais que estruturam essa desigualdade, divididas em quatro eixos:
+Atualmente, o painel disponibiliza tanto o mapeamento das variáveis brutas quanto do indicador sintético definitivo, derivado de uma Análise de Componentes Principais (PCA) que reduziu o território a quatro eixos fundamentais:
 
 * **Fricção estatal:** distância física e saturação burocrática de equipamentos públicos de saúde e assistência social.
 * **Fricção tecnológica e ambiental:** mapeamento de desertos de conectividade (antenas/ERBs) e sobreposição de áreas de risco climático.
 * **Fricção de mobilidade:** acessibilidade ao transporte público, compreendido como o hardware essencial para a circulação urbana.
 * **Fricção educacional:** indicadores de precariedade de infraestrutura digital escolar e taxas de evasão.
+
+* **Dimensão 1 (Apagão Estrutural):** fricção digital combinada à precariedade sanitária e superlotação de serviços estruturais.
+* **Dimensão 2 (Isolamento da Saúde):** barreiras físicas e fricção espacial de acesso à rede de Atenção Básica (UBS).
+* **Dimensão 3 (Custo Social da Assistência):** demanda latente penalizada pelo afastamento e custo social da rede de assistência.
+* **Dimensão 4 (Apagão Educacional):** desertos de letramento digital e o impacto da precariedade infraestrutural na evasão escolar.
 
 *Nota: o indicador sintético definitivo está atualmente em fase de modelagem matemática utilizando Análise de Componentes Principais (PCA) e será integrado em breve.*
 
