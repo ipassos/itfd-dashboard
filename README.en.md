@@ -6,8 +6,6 @@
 
 ---
 
-## 🇺🇸 English version
-
 This repository contains the research and code for my B.S. Thesis in Statistics at UFRGS: the development of the **Territorial Index of Digital Friction (TIDF) in Porto Alegre**. 
 
 **Core deliverables:**
