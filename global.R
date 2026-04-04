@@ -17,6 +17,9 @@ library(readr)
 base_tcc <- readRDS("data/base_tcc_espacial_COMPLETA.rds") %>%
   st_transform(4326) 
 
+base_bairros <- readRDS("data/base_bairros_itfd.rds") %>%
+  st_transform(4326)
+
 # Extrai as 4 pontas geográficas de Porto Alegre para travar o mapa (bounding box)
 bbox <- st_bbox(base_tcc)
 

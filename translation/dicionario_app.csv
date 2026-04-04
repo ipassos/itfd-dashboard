@@ -95,3 +95,8 @@ ui;grp_dimensoes;DIMENSÕES (PCA);DIMENSIONS (PCA)
 ui;grp_estatal;FRICÇÃO ESTATAL E CUIDADOS;STATE & CARE FRICTION
 ui;grp_tech_edu;FRICÇÃO TECH E EDUCAÇÃO;TECH & EDUCATION FRICTION
 ui;grp_urbana;FRICÇÃO URBANA E LOGÍSTICA;URBAN & LOGISTIC FRICTION
+ui;label_nivel;Nível de Agregação:;Aggregation Level:
+ui;nivel_bairro;Bairros;Neighborhoods
+ui;nivel_setor;Setores Censitários;Census Tracts
+ui;label_sim;Sim;Yes
+ui;label_nao;Não;No

@@ -14,7 +14,7 @@ function(input, output, session) {
     lang <- input$idioma
     
     # --------------------------------------------------------------------------
-    # CONSTRUÇÃO DO MENU AGRUPADO (Substitui o vars_dic antigo)
+    # CONSTRUÇÃO DO MENU AGRUPADO
     # --------------------------------------------------------------------------
     lista_escolhas <- list()
     
@@ -59,8 +59,10 @@ function(input, output, session) {
       setNames("friccao_invisibilidade", t_txt("friccao_invisibilidade", lang)),
       setNames("flag_risco_ambiental",  t_txt("flag_risco_ambiental", lang))
     )
-    # --------------------------------------------------------------------------
     
+    # --------------------------------------------------------------------------
+    # ESTRUTURA VISUAL DO APLICATIVO
+    # --------------------------------------------------------------------------
     tabsetPanel(
       
       # ABA 1: Explorador Espacial
@@ -71,7 +73,17 @@ function(input, output, session) {
                    h4(t_txt("titulo_controles", lang)),
                    p(t_txt("desc_controles", lang)),
                    
-                   # ATUALIZAÇÃO AQUI: choices recebe a lista_escolhas e selected vira o Índice
+                   # NOVO BOTÃO: Escolha de Setor vs Bairro
+                   radioButtons("nivel_espacial", t_txt("label_nivel", lang),
+                                choices = setNames(
+                                  c("bairro", "setor"), 
+                                  c(t_txt("nivel_bairro", lang), t_txt("nivel_setor", lang))
+                                ), 
+                                selected = "bairro", inline = TRUE),
+                   
+                   hr(),
+                   
+                   # MENU SUSPENSO AGRUPADO
                    selectInput("variavel_selecionada", t_txt("label_variavel", lang), 
                                choices = lista_escolhas, selected = "ITFD_score"),
                    
@@ -130,7 +142,7 @@ function(input, output, session) {
                         
                         hr(),
                         
-                        # Próximos Passos
+                        # Metodologia PCA
                         h2(t_txt("titulo_proximos_passos", lang), style = "margin-top: 30px;"),
                         p(strong(t_txt("subtítulo_pca", lang))),
                         
@@ -143,7 +155,6 @@ function(input, output, session) {
       ) 
     ) 
   })
-  
   # ----------------------------------------------------------------------------
   # Texto Dinâmica
   # ----------------------------------------------------------------------------
@@ -172,61 +183,83 @@ function(input, output, session) {
   # Mapa Interativo
   # ----------------------------------------------------------------------------
   output$mapa_interativo <- renderLeaflet({
-    req(input$variavel_selecionada)
+    req(input$variavel_selecionada, input$nivel_espacial)
     var_plot <- input$variavel_selecionada
     lang <- input$idioma
+    nivel <- input$nivel_espacial
+    
+    # 1. Escolhe a base de dados dependendo do nível espacial
+    dados_sf <- if (nivel == "bairro") base_bairros else base_tcc
     
     nome_exibicao <- t_txt(var_plot, lang)
-    nome_bairro <- t_txt("col_bairro", lang) 
-    
-    valores <- base_tcc[[var_plot]]
-    paleta_cores <- colorNumeric(palette = "inferno", domain = valores, reverse = TRUE, na.color = "transparent")
+    valores <- dados_sf[[var_plot]]
     
     sep_milhar <- ifelse(lang == "pt", ".", ",")
     sep_decimal <- ifelse(lang == "pt", ",", ".")
     
-    valores_formatados <- format(
-      round(valores, 2), 
-      big.mark = sep_milhar, 
-      decimal.mark = sep_decimal, 
-      nsmall = 2 
-    )
+    # 2. Lógica Condicional de Escala (Discreta vs Contínua)
+    # Só é binário se for Favela/Risco E estivermos olhando para o setor censitário
+    is_discrete <- var_plot %in% c("flag_favela", "flag_risco_ambiental") && nivel == "setor"
     
-    tooltip_texto <- sprintf(
-      "<strong>%s:</strong> %s<br/><strong>%s:</strong> %s<br/><strong>%s:</strong> %s",
-      t_txt("col_setor", lang), base_tcc$code_tract, 
-      nome_bairro, base_tcc$name_neighborhood,      
-      nome_exibicao, valores_formatados
-    ) %>% lapply(htmltools::HTML)
+    if (is_discrete) {
+      # Mapeia 0 e 1 para cores categóricas fixas
+      paleta_cores <- colorFactor(palette = c("#2c7bb6", "#d7191c"), domain = c(0, 1))
+      
+      valores_formatados <- ifelse(valores == 1, t_txt("label_sim", lang), t_txt("label_nao", lang))
+      
+      # Legenda categórica
+      formatacao_legenda <- function(type, cuts, p) {
+        c(t_txt("label_nao", lang), t_txt("label_sim", lang))
+      }
+      
+    } else {
+      # Mapeia valores numéricos contínuos
+      paleta_cores <- colorNumeric(palette = "inferno", domain = valores, reverse = TRUE, na.color = "transparent")
+      
+      valores_formatados <- format(round(valores, 2), big.mark = sep_milhar, decimal.mark = sep_decimal, nsmall = 2)
+      
+      # Legenda contínua
+      formatacao_legenda <- function(type, cuts, p) {
+        format(round(cuts, 2), big.mark = sep_milhar, decimal.mark = sep_decimal, nsmall = 2, scientific = FALSE)
+      }
+    }
     
-    leaflet(base_tcc, options = leafletOptions(minZoom = 10, maxZoom = 18)) %>%
+    # 3. Textos do Tooltip dinâmicos de acordo com o nível de agregação
+    if (nivel == "bairro") {
+      tooltip_texto <- sprintf(
+        "<strong>%s:</strong> %s<br/><strong>População:</strong> %s<br/><strong>%s:</strong> %s",
+        t_txt("col_bairro", lang), dados_sf$name_neighborhood,      
+        format(round(dados_sf$populacao, 0), big.mark = sep_milhar),
+        nome_exibicao, valores_formatados
+      ) %>% lapply(htmltools::HTML)
+    } else {
+      tooltip_texto <- sprintf(
+        "<strong>%s:</strong> %s<br/><strong>%s:</strong> %s<br/><strong>%s:</strong> %s",
+        t_txt("col_setor", lang), dados_sf$code_tract, 
+        t_txt("col_bairro", lang), dados_sf$name_neighborhood,      
+        nome_exibicao, valores_formatados
+      ) %>% lapply(htmltools::HTML)
+    }
+    
+    # 4. Renderiza o mapa com Leaflet
+    leaflet(dados_sf, options = leafletOptions(minZoom = 10, maxZoom = 18)) %>%
       addProviderTiles(providers$CartoDB.Positron) %>% 
-      setMaxBounds(
-        lng1 = bbox[["xmin"]], lat1 = bbox[["ymin"]],
-        lng2 = bbox[["xmax"]], lat2 = bbox[["ymax"]]
-      ) %>%
+      # setMaxBounds opcional, deixe se quiser travar em Porto Alegre
       addPolygons(
-        fillColor = ~paleta_cores(valores), weight = 0.5, opacity = 1, color = "white",
-        dashArray = "3", fillOpacity = 0.85,
-        highlightOptions = highlightOptions(weight = 2, color = "#333", dashArray = "", fillOpacity = 1, bringToFront = TRUE),
+        fillColor = ~paleta_cores(valores), weight = if(nivel == "bairro") 1.5 else 0.5, 
+        opacity = 1, color = "white",
+        dashArray = if(nivel == "bairro") "" else "3", fillOpacity = 0.85,
+        highlightOptions = highlightOptions(weight = 3, color = "#333", dashArray = "", fillOpacity = 1, bringToFront = TRUE),
         label = tooltip_texto,
         labelOptions = labelOptions(style = list("font-weight" = "normal", padding = "3px 8px"), textsize = "13px", direction = "auto")
       ) %>%
       addLegend(
         pal = paleta_cores, 
-        values = ~valores, 
+        values = if(is_discrete) c(0, 1) else valores, 
         opacity = 0.9, 
         title = nome_exibicao, 
         position = "bottomright",
-        labFormat = function(type, cuts, p) {
-          format(
-            round(cuts, 2), 
-            big.mark = sep_milhar, 
-            decimal.mark = sep_decimal, 
-            nsmall = 2, 
-            scientific = FALSE
-          )
-        }
+        labFormat = formatacao_legenda
       )
   })
   
