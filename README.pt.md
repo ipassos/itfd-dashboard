@@ -10,6 +10,8 @@
 
 Bem-vindo(a) ao painel interativo de mapeamento das desigualdades sociotécnicas de Porto Alegre, Brasil. Esta aplicação de código aberto é o produto de um Trabalho de Conclusão de Curso (TCC) em Estatística na Universidade Federal do Rio Grande do Sul (UFRGS), sob orientação do Prof. Cristiano Lima Hackmann.
 
+![Interface do Dashboard](prints/itdf-pt-1.png)
+
 O **Índice Territorial de Fricção Digital (ITFD)** propõe que a exclusão digital não se resume à posse de um smartphone, mas a um acúmulo de fricções materiais e burocráticas impostas pelo território no capitalismo de plataforma. 
 
 Atualmente, o painel disponibiliza tanto o mapeamento das variáveis brutas quanto do indicador sintético definitivo, derivado de uma Análise de Componentes Principais (PCA) que reduziu o território a quatro eixos fundamentais:
@@ -24,7 +26,10 @@ Atualmente, o painel disponibiliza tanto o mapeamento das variáveis brutas quan
 * **Dimensão 3 (Apagão Escolar Digital):** Isola a exclusão tecnológica escolar, mapeando os bolsões onde faltam internet, laboratórios e letramento nas escolas do entorno.
 * **Dimensão 4 (Isolamento de Mobilidade):** Demonstra a variação na densidade de transporte público atrelada aos índices de evasão escolar.
 
+<<<<<<< HEAD
 *Nota: O **ITFD Geral (Score 0-100)** é a soma ponderada dessas componentes, sintetizando a exclusão espacial do capitalismo de plataforma em Porto Alegre.*
+=======
+>>>>>>> e3bc9aa0dc0a6f497824cd904d931916f3966ed2
 
 ###  Tecnologias e arquitetura
 

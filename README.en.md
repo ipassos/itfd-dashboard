@@ -6,8 +6,6 @@
 
 ---
 
-## 🇺🇸 English version
-
 This repository contains the research and code for my B.S. Thesis in Statistics at UFRGS: the development of the **Territorial Index of Digital Friction (TIDF) in Porto Alegre**. 
 
 **Core deliverables:**
@@ -20,6 +18,8 @@ This repository contains the research and code for my B.S. Thesis in Statistics 
 ### About the project
 
 Welcome to the interactive mapping dashboard of sociotechnical inequalities in Porto Alegre, Brazil. This open-source application is the product of a Bachelor's Thesis in Statistics at the Federal University of Rio Grande do Sul (UFRGS), supervised by Prof. Cristiano Lima Hackmann.
+
+![Interface do Dashboard](prints/itdf-en-1.png)
 
 The **Territorial Index of Digital Friction (TIDF)** proposes that digital exclusion is not merely about smartphone ownership, but an accumulation of material and bureaucratic frictions imposed by the territory in platform capitalism. 
 
