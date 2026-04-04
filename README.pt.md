@@ -19,12 +19,12 @@ Atualmente, o painel disponibiliza tanto o mapeamento das variáveis brutas quan
 * **Fricção de mobilidade:** acessibilidade ao transporte público, compreendido como o hardware essencial para a circulação urbana.
 * **Fricção educacional:** indicadores de precariedade de infraestrutura digital escolar e taxas de evasão.
 
-* **Dimensão 1 (Apagão Estrutural):** fricção digital combinada à precariedade sanitária e superlotação de serviços estruturais.
-* **Dimensão 2 (Isolamento da Saúde):** barreiras físicas e fricção espacial de acesso à rede de Atenção Básica (UBS).
-* **Dimensão 3 (Custo Social da Assistência):** demanda latente penalizada pelo afastamento e custo social da rede de assistência.
-* **Dimensão 4 (Apagão Educacional):** desertos de letramento digital e o impacto da precariedade infraestrutural na evasão escolar.
+* **Dimensão 1 (Deserto de Direitos):** O eixo principal de exclusão, evidenciando a ausência simultânea de pavimentação, saneamento e assistência social (Pobreza Sincronizada).
+* **Dimensão 2 (Isolamento da Saúde):** Captura o distanciamento da rede de Atenção Básica, mostrando territórios com severo déficit de acesso primário ao SUS.
+* **Dimensão 3 (Apagão Escolar Digital):** Isola a exclusão tecnológica escolar, mapeando os bolsões onde faltam internet, laboratórios e letramento nas escolas do entorno.
+* **Dimensão 4 (Isolamento de Mobilidade):** Demonstra a variação na densidade de transporte público atrelada aos índices de evasão escolar.
 
-*Nota: o indicador sintético definitivo está atualmente em fase de modelagem matemática utilizando Análise de Componentes Principais (PCA) e será integrado em breve.*
+*Nota: O **ITFD Geral (Score 0-100)** é a soma ponderada dessas componentes, sintetizando a exclusão espacial do capitalismo de plataforma em Porto Alegre.*
 
 ###  Tecnologias e arquitetura
 

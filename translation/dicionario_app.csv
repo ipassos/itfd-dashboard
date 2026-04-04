@@ -14,10 +14,10 @@ ui;titulo_sobre;Infraestrutura e fricção digital em Porto Alegre;Infrastructur
 ui;texto_sobre_1;Esta aplicação mapeia as desigualdades de infraestrutura e acesso em Porto Alegre, integrando dados demográficos, urbanos e tecnológicos para identificar zonas de exclusão.;This application maps infrastructure and access inequalities in Porto Alegre, integrating demographic, urban, and technological data to identify exclusion zones.
 ui;texto_sobre_2;O Índice Territorial de Fricção Digital (ITFD) propõe que a exclusão digital não é apenas a ausência de um smartphone, mas um acúmulo de fricções espaciais e materiais que impedem a cidadania plena.;The Territorial Index of Digital Friction (TIDF) proposes that digital exclusion is not just the absence of a smartphone, but an accumulation of spatial and material frictions that prevent full citizenship.
 ui;texto_sobre_3;Atualmente, o painel disponibiliza tanto o mapeamento das variáveis brutas quanto do indicador sintético definitivo, derivado de uma Análise de Componentes Principais (PCA) que reduziu o território a quatro eixos fundamentais:;Currently, the dashboard provides the mapping of both raw variables and the definitive composite index, derived from a Principal Component Analysis (PCA) that reduced the territory into four foundational pillars:
-ui;texto_sobre_eixo1;Dimensão 1 (Apagão Estrutural): fricção digital combinada à precariedade sanitária e superlotação de serviços estruturais.;Dimension 1 (Structural Blackout): digital friction combined with sanitary precariousness and structural services overcrowding.
-ui;texto_sobre_eixo2;Dimensão 2 (Isolamento da Saúde): barreiras físicas e fricção espacial de acesso à rede de Atenção Básica (UBS).;Dimension 2 (Health Isolation): physical barriers and spatial friction for accessing the Primary Healthcare network (UBS).
-ui;texto_sobre_eixo3;Dimensão 3 (Custo Social da Assistência): demanda latente penalizada pelo afastamento e custo social da rede de assistência.;Dimension 3 (Social Assistance Cost): latent demand penalized by the distance and social cost of the social assistance network.
-ui;texto_sobre_eixo4;Dimensão 4 (Apagão Educacional): desertos de letramento digital e o impacto da precariedade infraestrutural na evasão escolar.;Dimension 4 (Educational Blackout): digital literacy deserts and the impact of precarious infrastructure on school dropout rates.
+ui;texto_sobre_eixo1;Dimensão 1 (Deserto de Direitos): o eixo principal de exclusão, evidenciando a ausência simultânea de pavimentação, saneamento e assistência social (Pobreza Sincronizada).;Dimension 1 (Rights Desert): The main axis of exclusion, highlighting the simultaneous absence of paving, sanitation, and social assistance (Synchronized Poverty).
+ui;texto_sobre_eixo2;Dimensão 2 (Isolamento da Saúde): captura o distanciamento da rede de Atenção Básica, mostrando territórios com severo déficit de acesso primário ao SUS.;Dimension 2 (Health Isolation): Captures the distance from the Primary Care network, showing territories with a severe deficit in primary access to the public health system (SUS).
+ui;texto_sobre_eixo3;Dimensão 3 (Apagão Escolar Digital): isola a exclusão tecnológica escolar, mapeando os bolsões onde faltam internet, laboratórios e letramento nas escolas do entorno.;Dimension 3 (Digital School Blackout): Isolates school technological exclusion, mapping pockets lacking internet, laboratories, and digital literacy in surrounding schools.
+ui;texto_sobre_eixo4;Dimensão 4 (Isolamento de Mobilidade): demonstra a variação na densidade de transporte público atrelada aos índices de evasão escolar.;Dimension 4 (Mobility Isolation): Demonstrates the variation in public transport density linked to school dropout rates.
 ui;titulo_proximos_passos;Metodologia Estatística (PCA);Statistical Methodology (PCA)
 ui;subtítulo_pca;Cálculo do ITFD Geral (Score 0-100);Calculation of the General TIDF (Score 0-100)
 ui;nota_atualizacao_label;Como interpretar o índice:;How to interpret the index:
@@ -60,19 +60,31 @@ explicacao;flag_risco_ambiental;Sinaliza a sobreposição do setor censitário c
 explicacao;precariedade_digital_entorno;Soma a ausência de internet, banda larga e laboratórios de informática nas escolas próximas, indicando apagão material educativo.;Sums the absence of internet, broadband, and computer labs in nearby schools, indicating educational material blackout.
 explicacao;tx_letramento_digital_entorno;Calcula a proporção de turmas com disciplinas de informática nas escolas da região, refletindo a formação tecnológica emancipatória.;Calculates the proportion of classes with computer science subjects in the region's schools, reflecting emancipatory technological education.
 explicacao;taxa_abandono_entorno;Representa a média de evasão das escolas locais, servindo como proxy para a falha da rede de proteção e inserção precária no mercado plataformizado.;Represents the average dropout rate of local schools, serving as a proxy for the failure of the protection network and precarious insertion in the platform labor market.
-ui;col_bairro;Bairro;
+ui;col_bairro;Bairro;Neighborhood
 ui;titulo_autoria;Autoria e contexto;Authorship and context
 ui;texto_autoria;Este dashboard está sendo desenvolvido por Iara Cunha Passos como parte do Trabalho de Conclusão de Curso (TCC) do bacharelado em Estatística da UFRGS, orientado pelo Prof. Cristiano Lima Hackmann. A ferramenta visa traduzir espacialmente as métricas de fricção digital em Porto Alegre.;This dashboard is being developed by Iara Cunha Passos as part of the Bachelor's Thesis in Statistics at UFRGS, supervised by Prof. Cristiano Lima Hackmann. The tool aims to spatially translate digital friction metrics in Porto Alegre.
 ui;titulo_codigo;Código Aberto;Open Source
 ui;texto_codigo;O código-fonte deste projeto e o pipeline de dados espaciais estão disponíveis publicamente no Codeberg.;The source code for this project and the spatial data pipeline are publicly available on Codeberg.
 ui;botao_codeberg;Acessar Repositório no Codeberg;Access Repository on Codeberg
 variavel;ITFD_score;ITFD Geral (Score 0 a 100);General TIDF (Score 0 to 100)
-variavel;dim1_estrutural_score;Dimensão 1: Apagão Estrutural;Dimension 1: Structural Blackout
-variavel;dim2_saude_score;Dimensão 2: Isolamento da Saúde;Dimension 2: Health Isolation
-variavel;dim3_assistencia_score;Dimensão 3: Custo Social da Assistência;Dimension 3: Social Assistance Cost
-variavel;dim4_educacao_score;Dimensão 4: Apagão Educacional;Dimension 4: Educational Blackout
+variavel;dim1_deserto_direitos_score;Dimensão 1: Deserto de Direitos;Dimension 1: Rights Desert
+variavel;dim2_saude_cuidado_score;Dimensão 2: Isolamento da Saúde;Dimension 2: Health Isolation
+variavel;dim3_apagao_escolar_score;Dimensão 3: Apagão Escolar Digital;Dimension 3: Digital School Blackout
+variavel;dim4_isolamento_mov_score;Dimensão 4: Isolamento de Mobilidade;Dimension 4: Mobility Isolation
 explicacao;ITFD_score;O Índice Territorial de Fricção Digital (ITFD) é uma métrica sintética de 0 a 100 gerada por Análise de Componentes Principais (PCA). Ele consolida e mede a exclusão multidimensional gerada pelas barreiras do território.;The Territorial Index of Digital Friction (TIDF) is a composite metric from 0 to 100 generated by Principal Component Analysis (PCA). It consolidates and measures the multidimensional exclusion generated by territorial barriers.
-explicacao;dim1_estrutural_score;Primeiro componente principal. Captura a fricção digital combinada à precariedade sanitária e superlotação de serviços estruturais.;First principal component. Captures digital friction combined with sanitary precariousness and structural services overcrowding.
-explicacao;dim2_saude_score;Segundo componente principal. Mede as barreiras físicas e a fricção espacial de acesso à rede de Atenção Básica (UBS).;Second principal component. Measures physical barriers and spatial friction for accessing the Primary Healthcare network (UBS).
-explicacao;dim3_assistencia_score;Terceiro componente principal. Avalia a demanda latente penalizada pelo afastamento e custo social da rede de assistência (FASC).;Third principal component. Evaluates latent demand penalized by the distance and social cost of the social assistance network (FASC).
-explicacao;dim4_educacao_score;Quarto componente principal. Representa os desertos de letramento digital e o impacto da precariedade na evasão escolar no entorno.;Fourth principal component. Represents digital literacy deserts and the impact of precariousness on school dropout rates in the surroundings.
+explicacao;dim1_deserto_direitos_score;O eixo principal de exclusão, evidenciando a ausência simultânea de pavimentação, saneamento e assistência social (Pobreza Sincronizada).;The main axis of exclusion, highlighting the simultaneous absence of paving, sanitation, and social assistance (Synchronized Poverty).
+explicacao;dim2_saude_cuidado_score;Captura o distanciamento da rede de Atenção Básica, mostrando territórios com severo déficit de acesso primário ao SUS.;Captures the distance from the Primary Care network, showing territories with a severe deficit in primary access to the public health system (SUS).
+explicacao;dim3_apagao_escolar_score;Isola a exclusão tecnológica escolar, mapeando os bolsões onde faltam internet, laboratórios e letramento nas escolas do entorno.;Isolates school technological exclusion, mapping pockets lacking internet, laboratories, and digital literacy in surrounding schools.
+explicacao;dim4_isolamento_mov_score;Demonstra a variação na densidade de transporte público atrelada aos índices de evasão escolar.;Demonstrates the variation in public transport density linked to school dropout rates.
+variavel;mediana_download_micro;Telecomunicações: Velocidade de Download (Anatel);Telecommunications: Download Speed (Anatel)
+variavel;dist_banco_m;Infraestrutura: Distância até Banco (Bacen);Infrastructure: Distance to Bank (Bacen)
+variavel;friccao_logistica;Território: Fricção Logística (Pavimentação);Territory: Logistic Friction (Paving)
+variavel;friccao_pedestre;Território: Fricção para Pedestres;Territory: Pedestrian Friction
+variavel;falha_infraestrutura;Território: Falha de Infraestrutura Urbana;Territory: Urban Infrastructure Failure
+variavel;friccao_invisibilidade;Território: Invisibilidade Urbana;Territory: Urban Invisibility
+explicacao;mediana_download_micro;Qualidade de experiência de conexão (QoE Anatel).;Connection experience quality (QoE Anatel).
+explicacao;dist_banco_m;Isolamento da infraestrutura financeira física (Bacen).;Isolation from physical financial infrastructure (Bacen).
+explicacao;friccao_logistica;Ausência de pavimentação adequada.;Absence of adequate paving.
+explicacao;friccao_pedestre;Ausência de calçadas, rampas e iluminação pública.;Absence of sidewalks, ramps, and public lighting.
+explicacao;falha_infraestrutura;Precariedade em redes de esgoto e escoamento (IBGE).;Precariousness in sewage and drainage networks (IBGE).
+explicacao;friccao_invisibilidade;Ausência de identificação de logradouros (ruas sem nome).;Absence of street identification (unnamed streets).

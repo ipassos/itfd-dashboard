@@ -30,12 +30,12 @@ Currently, the dashboard provides the mapping of both raw variables and the defi
 * **Mobility friction:** accessibility to public transportation, understood as the essential hardware for urban circulation.
 * **Educational friction:** indicators of precarious school digital infrastructure and dropout rates.
 
-* **Dimension 1 (Structural Blackout):** digital friction combined with sanitary precariousness and structural services overcrowding.
-* **Dimension 2 (Health Isolation):** physical barriers and spatial friction for accessing the Primary Healthcare network (UBS).
-* **Dimension 3 (Social Assistance Cost):** latent demand penalized by the distance and social cost of the social assistance network.
-* **Dimension 4 (Educational Blackout):** digital literacy deserts and the impact of precarious infrastructure on school dropout rates.
+* **Dimension 1 (Rights Desert):** The main axis of exclusion, highlighting the simultaneous absence of paving, sanitation, and social assistance (Synchronized Poverty).
+* **Dimension 2 (Health Isolation):** Captures the distance from the Primary Care network, showing territories with a severe deficit in primary healthcare access.
+* **Dimension 3 (Digital School Blackout):** Isolates school technological exclusion, mapping pockets lacking internet, laboratories, and digital literacy in surrounding schools.
+* **Dimension 4 (Mobility Isolation):** Demonstrates the variation in public transport density linked to school dropout rates.
 
-*Note: The _General TIDF (Score 0-100)_ is the weighted sum of these components, synthesizing the spatial exclusion of Porto Alegre's platform capitalism.*
+*Note: The **General TIDF (Score 0-100)** is the weighted sum of these components, synthesizing the spatial exclusion of Porto Alegre's platform capitalism.*
 
 ### Tech stack & architecture
 
