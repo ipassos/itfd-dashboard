@@ -9,12 +9,57 @@ function(input, output, session) {
   output$titulo_dinamico <- renderText({ t_txt("titulo_app", input$idioma) })
   
   # Constrói toda a interface baseada no idioma escolhido
+  # Constrói toda a interface baseada no idioma escolhido
   output$interface_principal <- renderUI({
     lang <- input$idioma
     
-    # Isola do dicionário as variáveis do dropdown
-    vars_dic <- dicionario %>% filter(tipo == "variavel")
-    variaveis_mapa <- setNames(vars_dic$chave, vars_dic[[lang]])
+    # --------------------------------------------------------------------------
+    # CONSTRUÇÃO DO MENU AGRUPADO (Substitui o vars_dic antigo)
+    # --------------------------------------------------------------------------
+    lista_escolhas <- list()
+    
+    # Grupo 1: O Indicador Geral
+    lista_escolhas[[t_txt("grp_indicador", lang)]] <- c(
+      setNames("ITFD_score", t_txt("ITFD_score", lang))
+    )
+    
+    # Grupo 2: As Dimensões do PCA
+    lista_escolhas[[t_txt("grp_dimensoes", lang)]] <- c(
+      setNames("dim1_deserto_direitos_score", t_txt("dim1_deserto_direitos_score", lang)),
+      setNames("dim2_saude_cuidado_score",    t_txt("dim2_saude_cuidado_score", lang)),
+      setNames("dim3_apagao_escolar_score",   t_txt("dim3_apagao_escolar_score", lang)),
+      setNames("dim4_isolamento_mov_score",   t_txt("dim4_isolamento_mov_score", lang))
+    )
+    
+    # Grupo 3: Variáveis de Saúde e Assistência
+    lista_escolhas[[t_txt("grp_estatal", lang)]] <- c(
+      setNames("custo_social_cras",     t_txt("custo_social_cras", lang)),
+      setNames("custo_social_creas",    t_txt("custo_social_creas", lang)),
+      setNames("distancia_ubs_metros",  t_txt("distancia_ubs_metros", lang)),
+      setNames("habitantes_por_ubs",    t_txt("habitantes_por_ubs", lang))
+    )
+    
+    # Grupo 4: Variáveis Tech e Educação
+    lista_escolhas[[t_txt("grp_tech_edu", lang)]] <- c(
+      setNames("dist_antena_metros",           t_txt("dist_antena_metros", lang)),
+      setNames("mediana_download_micro",       t_txt("mediana_download_micro", lang)),
+      setNames("precariedade_digital_entorno", t_txt("precariedade_digital_entorno", lang)),
+      setNames("tx_letramento_digital_entorno", t_txt("tx_letramento_digital_entorno", lang)),
+      setNames("alunos_por_pc_entorno",        t_txt("alunos_por_pc_entorno", lang)),
+      setNames("taxa_abandono_entorno",        t_txt("taxa_abandono_entorno", lang))
+    )
+    
+    # Grupo 5: Variáveis Urbanas e Logística
+    lista_escolhas[[t_txt("grp_urbana", lang)]] <- c(
+      setNames("log_oferta_onibus",     t_txt("log_oferta_onibus", lang)),
+      setNames("dist_banco_m",          t_txt("dist_banco_m", lang)),
+      setNames("friccao_logistica",     t_txt("friccao_logistica", lang)),
+      setNames("friccao_pedestre",      t_txt("friccao_pedestre", lang)),
+      setNames("falha_infraestrutura",  t_txt("falha_infraestrutura", lang)),
+      setNames("friccao_invisibilidade", t_txt("friccao_invisibilidade", lang)),
+      setNames("flag_risco_ambiental",  t_txt("flag_risco_ambiental", lang))
+    )
+    # --------------------------------------------------------------------------
     
     tabsetPanel(
       
@@ -26,8 +71,9 @@ function(input, output, session) {
                    h4(t_txt("titulo_controles", lang)),
                    p(t_txt("desc_controles", lang)),
                    
+                   # ATUALIZAÇÃO AQUI: choices recebe a lista_escolhas e selected vira o Índice
                    selectInput("variavel_selecionada", t_txt("label_variavel", lang), 
-                               choices = variaveis_mapa, selected = "habitantes_por_cras"),
+                               choices = lista_escolhas, selected = "ITFD_score"),
                    
                    uiOutput("caixa_explicativa"),
                    hr(),
@@ -96,7 +142,7 @@ function(input, output, session) {
                ) 
       ) 
     ) 
-  }) 
+  })
   
   # ----------------------------------------------------------------------------
   # Texto Dinâmica

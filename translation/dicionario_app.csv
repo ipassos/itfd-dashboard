@@ -26,6 +26,7 @@ ui;col_setor;Cód. setor IBGE;IBGE tract code
 ui;col_pop;População total;Total population
 ui;col_regiao_op;Região do orçamento participativo;Participatory budgeting region
 ui;sem_texto;Metodologia em fase de documentação.;Methodology under documentation.
+variavel;alunos_por_pc_entorno;Educação: saturação de equipamentos de informática nas escolas mais próximas.;Education: saturation of computer equipment in the nearest schools.
 variavel;habitantes_por_cras;Assistência Básica: saturação (habitantes/CRAS);Basic assistance: saturation (inhabitants/CRAS)
 variavel;distancia_ubs_metros;Saúde: distância até UBS (metros);Health: distance to UBS (meters)
 variavel;distancia_cras_metros;Assistência Básica: distância até CRAS (metros);Basic Assistance: distance to CRAS (meters)
@@ -88,3 +89,9 @@ explicacao;friccao_logistica;Ausência de pavimentação adequada.;Absence of ad
 explicacao;friccao_pedestre;Ausência de calçadas, rampas e iluminação pública.;Absence of sidewalks, ramps, and public lighting.
 explicacao;falha_infraestrutura;Precariedade em redes de esgoto e escoamento (IBGE).;Precariousness in sewage and drainage networks (IBGE).
 explicacao;friccao_invisibilidade;Ausência de identificação de logradouros (ruas sem nome).;Absence of street identification (unnamed streets).
+tipo;chave;pt;en
+ui;grp_indicador;INDICADOR SINTÉTICO;SYNTHETIC INDEX
+ui;grp_dimensoes;DIMENSÕES (PCA);DIMENSIONS (PCA)
+ui;grp_estatal;FRICÇÃO ESTATAL E CUIDADOS;STATE & CARE FRICTION
+ui;grp_tech_edu;FRICÇÃO TECH E EDUCAÇÃO;TECH & EDUCATION FRICTION
+ui;grp_urbana;FRICÇÃO URBANA E LOGÍSTICA;URBAN & LOGISTIC FRICTION
