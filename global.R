@@ -7,28 +7,35 @@ library(shiny)
 library(sf)
 library(dplyr)
 library(bslib)
-library(leaflet) 
+library(leaflet)
 library(DT)
 library(readr)
+library(htmltools)
+library(viridisLite)
 
 # ------------------------------------------------------------------------------
 # CARREGAMENTO DOS DADOS, LIMITES E DICIONÁRIO
 # ------------------------------------------------------------------------------
-base_tcc <- readRDS("data/base_tcc_espacial_COMPLETA.rds") %>%
-  st_transform(4326) 
+ler_camada_wgs84 <- function(caminho) {
+  obj <- readRDS(caminho)
+  if (is.na(st_crs(obj)) || st_crs(obj)$epsg != 4326) {
+    obj <- st_transform(obj, 4326)
+  }
+  obj
+}
 
-base_bairros <- readRDS("data/base_bairros_itfd.rds") %>%
-  st_transform(4326)
+base_tcc     <- ler_camada_wgs84("data/base_tcc_itfd.rds")
+base_bairros <- ler_camada_wgs84("data/base_bairros_itfd.rds")
 
-# Extrai as 4 pontas geográficas de Porto Alegre para travar o mapa (bounding box)
+# Extrai as 4 pontas geográficas de Porto Alegre (opcional para setMaxBounds)
 bbox <- st_bbox(base_tcc)
 
-# Lê o dicionário unificado
+# Lê o dicionário unificado (UTF-8, separado por ponto e vírgula)
 dicionario <- read_csv2("translation/dicionario_app.csv", show_col_types = FALSE)
 
-# Função auxiliar para buscar o texto certo dependendo do idioma selecionado
+# Busca rótulos de interface e nomes de variáveis sem colidir com 'explicacao'
 t_txt <- function(chave_busca, idioma) {
-  res <- dicionario[[idioma]][dicionario$chave == chave_busca]
-  if(length(res) == 0) return(chave_busca) 
-  return(res[1])
+  res <- dicionario[[idioma]][dicionario$chave == chave_busca & dicionario$tipo != "explicacao"]
+  if (length(res) == 0 || is.na(res[1])) return(chave_busca)
+  res[1]
 }
