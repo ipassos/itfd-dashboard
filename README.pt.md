@@ -1,6 +1,6 @@
 # Índice Territorial de Fricção Digital (ITFD) | Dashboard
 
-[![Acesso ao Dashboard](https://img.shields.io/badge/Acesso_ao_Dashboard-ShinyApps.io-blue?style=for-the-badge)](https://ipassos.shinyapps.io/itfd-dashboard/)
+[![Acesso ao Dashboard](https://img.shields.io/badge/Acesso_ao_Dashboard-ShinyApps.io-blue?style=for-the-badge)](https://iaracpassos-itfd-dashboard.share.connect.posit.cloud/)
 
 [ 🇺🇸 English Version ](README.en.md) 
 

@@ -1,6 +1,6 @@
 # Territorial Index of Digital Friction (TIDF) | Dashboard
 
-[![Access the Dashboard](https://img.shields.io/badge/Acesso_ao_Dashboard-ShinyApps.io-blue?style=for-the-badge)](https://ipassos.shinyapps.io/itfd-dashboard/)
+[![Access the Dashboard](https://img.shields.io/badge/Acesso_ao_Dashboard-ShinyApps.io-blue?style=for-the-badge)](https://iaracpassos-itfd-dashboard.share.connect.posit.cloud/)
 
 [ 🇧🇷 Versão em Português ](README.pt.md)
 
